@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Conecta · Espacios y servicios (wireframe)</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/razones.css">
+  <link rel="stylesheet" href="css/listado.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-ph" aria-label="Visit Conecta · Inicio">LOGO</a>
+      <nav class="main-nav" aria-label="Principal">
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-porque">Por qué Bogotá <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-porque">
+            <li><a href="#">Razones para elegir Bogotá</a></li>
+            <li><a href="#">Bogotá para reuniones en cifras</a></li>
+            <li><a href="#">Sectores y conocimiento</a></li>
+            <li><a href="#">Conectividad y ubicación</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-espacios">Espacios y servicios <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-espacios">
+            <li><a href="listado.html?tipo=locaciones">Locaciones</a></li>
+            <li><a href="listado.html?tipo=alojamiento">Alojamiento</a></li>
+            <li><a href="listado.html?tipo=proveedores">Proveedores especializados</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-experiencias">Experiencias para grupos <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-experiencias">
+            <li><a href="#">Cena y gastronomía</a></li>
+            <li><a href="#">Cultura y recorridos</a></li>
+            <li><a href="#">Integración de equipos</a></li>
+            <li><a href="#">Viajes de incentivo</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-organiza">Organiza tu evento <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-organiza">
+            <li><a href="#">Cómo podemos ayudarte</a></li>
+            <li><a href="#">Postula a Bogotá como sede</a></li>
+            <li><a href="#">Visitas de inspección</a></li>
+            <li><a href="#">Información práctica</a></li>
+            <li><a href="#">Materiales para tu evento</a></li>
+            <li><a href="#">Sostenibilidad y accesibilidad</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-agenda">Agenda de eventos <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-agenda">
+            <li><a href="#">Calendario de congresos, ferias y convenciones</a></li>
+            <li><a href="razon-eventos.html">Casos de éxito</a></li>
+          </ul>
+        </div>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="list-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta"><a href="index.html">Inicio</a> / <span>Espacios y servicios</span> / <span id="crumbType">Locaciones</span></nav>
+        <h1 class="intern-title" id="listTitle">Locaciones</h1>
+        <p class="lead" id="listDesc"></p>
+        <div class="type-tabs" id="typeTabs" role="tablist" aria-label="Tipo de resultado"></div>
+      </div>
+    </section>
+
+    <section class="list-section">
+      <div class="container list-layout">
+        <aside class="filters" id="filters" aria-label="Filtros">
+          <div class="filters-head">
+            <h2>Filtros</h2>
+            <button type="button" class="link-btn" id="clearFilters">Limpiar todo</button>
+            <button type="button" class="filters-close" id="filtersClose" aria-label="Cerrar filtros">✕</button>
+          </div>
+          <div id="filterGroups"></div>
+          <div class="filters-foot">
+            <button type="button" class="btn btn-primary" id="filtersApply">Ver resultados</button>
+          </div>
+        </aside>
+        <div class="filters-backdrop" id="filtersBackdrop"></div>
+
+        <div class="results">
+          <div class="search-summary" id="searchSummary"></div>
+
+          <div class="results-bar">
+            <button type="button" class="btn btn-outline filters-open-btn" id="filtersOpen">Filtros</button>
+            <span class="results-count" id="resultCount" role="status" aria-live="polite"></span>
+            <label class="sort">
+              <span>Ordenar por</span>
+              <select id="sortBy">
+                <option value="relevancia">Relevancia</option>
+                <option value="capacidad">Mayor capacidad</option>
+                <option value="nombre">Nombre A–Z</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="results-grid" id="resultsGrid"></div>
+
+          <div class="empty-state" id="emptyState" hidden>
+            <h3>No encontramos resultados con estos filtros</h3>
+            <p>Prueba quitando alguno de los filtros aplicados.</p>
+            <button type="button" class="btn btn-outline" id="emptyClear">Limpiar filtros</button>
+          </div>
+
+          <div class="results-more">
+            <button type="button" class="btn btn-outline" id="loadMore">Ver más resultados</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intern-cta">
+      <div class="container">
+        <h2>¿Necesitas ayuda para elegir?</h2>
+        <a href="index.html#eventSearch" class="btn btn-primary">Háblanos de tu evento</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/listado.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Conecta · Ubicación y esencia (wireframe)</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/razones.css">
+</head>
+<body data-razon="ubicacion">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-ph" aria-label="Visit Conecta · Inicio">LOGO</a>
+      <nav class="main-nav" aria-label="Principal">
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-porque">Por qué Bogotá <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-porque">
+            <li><a href="#">Razones para elegir Bogotá</a></li>
+            <li><a href="#">Bogotá para reuniones en cifras</a></li>
+            <li><a href="#">Sectores y conocimiento</a></li>
+            <li><a href="#">Conectividad y ubicación</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-espacios">Espacios y servicios <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-espacios">
+            <li><a href="listado.html?tipo=locaciones">Locaciones</a></li>
+            <li><a href="listado.html?tipo=alojamiento">Alojamiento</a></li>
+            <li><a href="listado.html?tipo=proveedores">Proveedores especializados</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-experiencias">Experiencias para grupos <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-experiencias">
+            <li><a href="#">Cena y gastronomía</a></li>
+            <li><a href="#">Cultura y recorridos</a></li>
+            <li><a href="#">Integración de equipos</a></li>
+            <li><a href="#">Viajes de incentivo</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-organiza">Organiza tu evento <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-organiza">
+            <li><a href="#">Cómo podemos ayudarte</a></li>
+            <li><a href="#">Postula a Bogotá como sede</a></li>
+            <li><a href="#">Visitas de inspección</a></li>
+            <li><a href="#">Información práctica</a></li>
+            <li><a href="#">Materiales para tu evento</a></li>
+            <li><a href="#">Sostenibilidad y accesibilidad</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-agenda">Agenda de eventos <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-agenda">
+            <li><a href="#">Calendario de congresos, ferias y convenciones</a></li>
+            <li><a href="razon-eventos.html">Casos de éxito</a></li>
+          </ul>
+        </div>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="intern-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta"><a href="index.html">Inicio</a> / <a href="index.html#razones">Razones para elegir a Bogotá</a> / <span>Ubicación y esencia</span></nav>
+        <h1 class="intern-title">Ubicación y esencia</h1>
+        <p class="lead">En el corazón de Latinoamérica, Bogotá combina infraestructura de talla mundial con experiencias auténticas. Lorem ipsum dolor sit amet.</p>
+      </div>
+    </section>
+
+    <section class="scrolly" data-scene="zoom" aria-label="Del continente a la ciudad">
+      <div class="scrolly-sticky">
+        <div class="container scene-bar">
+          <div class="scene-progress" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="container scene-stage">
+          <div class="loc-grid">
+            <div class="loc-steps">
+              <div class="loc-step" data-at="0">
+                <h3>En el corazón de las Américas</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bogotá equidista del norte y el sur del continente.</p>
+                <span class="data">0 h de vuelo</span>
+              </div>
+              <div class="loc-step" data-at="0.25">
+                <h3>Colombia, puerta de Suramérica</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus.</p>
+                <span class="data">00 millones de habitantes</span>
+              </div>
+              <div class="loc-step" data-at="0.5">
+                <h3>Bogotá, capital y centro de negocios</h3>
+                <p>1.ª ciudad de Colombia en contribución al PIB nacional y en visitantes por motivo de negocios (2024).</p>
+                <span class="data">2.640 m s. n. m.</span>
+              </div>
+              <div class="loc-step" data-at="0.75">
+                <h3>A pocas horas de todo el continente</h3>
+                <p>Lorem ipsum dolor sit amet. Anillos de tiempo de vuelo desde Bogotá hacia las principales ciudades.</p>
+                <span class="data">0 h · 0 h · 0 h</span>
+              </div>
+            </div>
+
+            <div class="loc-map">
+              <svg viewBox="0 0 600 600" role="img" aria-label="Mapa esquemático: zoom de las Américas a Bogotá">
+                <g class="zoom-group">
+                  <ellipse class="land" cx="215" cy="150" rx="175" ry="120"/>
+                  <path class="land" d="M250 250 Q 300 240 330 270 Q 300 300 300 300 Z"/>
+                  <ellipse class="land" cx="350" cy="430" rx="120" ry="165"/>
+                  <ellipse class="land land-focus" cx="302" cy="302" rx="24" ry="30" data-in="0.2,0.3"/>
+                  <text class="zoom-text" x="215" y="155" data-size="22" data-in="0,0" data-out="0.2,0.3">Norteamérica</text>
+                  <text class="zoom-text" x="360" y="470" data-size="22" data-in="0,0" data-out="0.2,0.3">Suramérica</text>
+                  <text class="zoom-text" x="302" y="350" data-size="20" data-in="0.25,0.35" data-out="0.55,0.62">Colombia</text>
+                </g>
+                <g class="ring-g" style="opacity:0"><circle class="ring" cx="300" cy="300" r="110"/><rect x="262" y="180" width="76" height="20" rx="3"/><text x="300" y="195">0 h · Lorem</text></g>
+                <g class="ring-g" style="opacity:0"><circle class="ring" cx="300" cy="300" r="185"/><rect x="262" y="105" width="76" height="20" rx="3"/><text x="300" y="120">0 h · Ipsum</text></g>
+                <g class="ring-g" style="opacity:0"><circle class="ring" cx="300" cy="300" r="260"/><rect x="262" y="30" width="76" height="20" rx="3"/><text x="300" y="45">0 h · Dolor</text></g>
+                <g class="pin" data-in="0.5,0.6">
+                  <circle class="pin-halo" cx="300" cy="300" r="18"/>
+                  <circle cx="300" cy="300" r="8"/>
+                  <text x="300" y="342">Bogotá</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container intern-body">
+        <div>
+          <h2>Una ciudad con esencia propia</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
+          <p>Cras mattis consectetur purus sit amet fermentum. Vestibulum id ligula porta felis euismod semper. Maecenas faucibus mollis interdum, nullam quis risus eget urna mollis ornare vel eu leo.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
+        </div>
+        <aside class="data-box">
+          <h3>Datos clave</h3>
+          <ul>
+            <li><strong>1.ª</strong>ciudad de Colombia en contribución al PIB nacional</li>
+            <li><strong>1.ª</strong>ciudad de Colombia en visitantes por negocios (2024)</li>
+            <li><strong>2.640 m</strong>de altitud · Lorem ipsum</li>
+          </ul>
+          <p class="data-src">Fuente: bogotabureau.org</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Otras razones para elegir a Bogotá</h2>
+        <div class="cards-grid cards-grid-3" id="otherReasons"></div>
+      </div>
+    </section>
+
+    <section class="intern-cta">
+      <div class="container">
+        <h2>¿Listo para traer tu evento a Bogotá?</h2>
+        <a href="index.html#eventSearch" class="btn btn-primary">Háblanos de tu evento</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/razones.js"></script>
+</body>
+</html>

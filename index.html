@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Conecta · Inicio (wireframe)</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo-ph" aria-label="Visit Conecta">LOGO</a>
+      <nav class="main-nav" aria-label="Principal">
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-porque">Por qué Bogotá <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-porque">
+            <li><a href="#">Razones para elegir Bogotá</a></li>
+            <li><a href="#">Bogotá para reuniones en cifras</a></li>
+            <li><a href="#">Sectores y conocimiento</a></li>
+            <li><a href="#">Conectividad y ubicación</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-espacios">Espacios y servicios <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-espacios">
+            <li><a href="listado.html?tipo=locaciones">Locaciones</a></li>
+            <li><a href="listado.html?tipo=alojamiento">Alojamiento</a></li>
+            <li><a href="listado.html?tipo=proveedores">Proveedores especializados</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-experiencias">Experiencias para grupos <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-experiencias">
+            <li><a href="#">Cena y gastronomía</a></li>
+            <li><a href="#">Cultura y recorridos</a></li>
+            <li><a href="#">Integración de equipos</a></li>
+            <li><a href="#">Viajes de incentivo</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-organiza">Organiza tu evento <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-organiza">
+            <li><a href="#">Cómo podemos ayudarte</a></li>
+            <li><a href="#">Postula a Bogotá como sede</a></li>
+            <li><a href="#">Visitas de inspección</a></li>
+            <li><a href="#">Información práctica</a></li>
+            <li><a href="#">Materiales para tu evento</a></li>
+            <li><a href="#">Sostenibilidad y accesibilidad</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-agenda">Agenda de eventos <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-agenda">
+            <li><a href="#">Calendario de congresos, ferias y convenciones</a></li>
+            <li><a href="razon-eventos.html">Casos de éxito</a></li>
+          </ul>
+        </div>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero banner -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <span class="ph-label">Imagen / video hero · 1920 × 720</span>
+      </div>
+
+      <div class="container hero-content">
+        <h1 class="hero-title">Bogotá, el destino para tu próximo evento</h1>
+        <p class="hero-sub">Texto de apoyo placeholder · una o dos líneas sobre la propuesta de valor MICE.</p>
+
+        <!-- Buscador estilo aerolínea -->
+        <form class="event-search" id="eventSearch" novalidate>
+          <div class="event-search-head">Háblanos de tu evento</div>
+
+          <div class="event-search-fields">
+            <!-- Asistentes -->
+            <div class="field dropdown" data-name="asistentes">
+              <span class="field-label">Asistentes</span>
+              <button type="button" class="field-trigger" aria-haspopup="listbox" aria-expanded="false">
+                <span class="field-value is-placeholder">Selecciona el aforo</span>
+                <span class="chev" aria-hidden="true">▾</span>
+              </button>
+              <ul class="dropdown-panel" role="listbox">
+                <li role="option" data-value="20-50">Entre 20 y 50</li>
+                <li role="option" data-value="50-100">Entre 50 y 100</li>
+                <li role="option" data-value="100-500">Entre 100 y 500</li>
+                <li role="option" data-value="500+">Más de 500</li>
+              </ul>
+            </div>
+
+            <!-- Tipo de evento -->
+            <div class="field dropdown" data-name="tipo">
+              <span class="field-label">Tipo de evento</span>
+              <button type="button" class="field-trigger" aria-haspopup="listbox" aria-expanded="false">
+                <span class="field-value is-placeholder">Selecciona el tipo</span>
+                <span class="chev" aria-hidden="true">▾</span>
+              </button>
+              <ul class="dropdown-panel" role="listbox">
+                <li role="option" data-value="congreso">Congreso</li>
+                <li role="option" data-value="convencion">Convención</li>
+                <li role="option" data-value="reunion">Reunión corporativa</li>
+                <li role="option" data-value="incentivo">Viaje de incentivo</li>
+                <li role="option" data-value="feria">Feria / Exposición</li>
+                <li role="option" data-value="seminario">Seminario / Taller</li>
+                <li role="option" data-value="lanzamiento">Lanzamiento de producto</li>
+                <li role="option" data-value="gala">Gala / Cena de premiación</li>
+                <li role="option" data-value="otro">Otro</li>
+              </ul>
+            </div>
+
+            <!-- Fecha tentativa -->
+            <div class="field">
+              <label class="field-label" for="fecha">Fecha tentativa</label>
+              <input class="field-input" type="month" id="fecha" name="fecha">
+            </div>
+
+            <button type="submit" class="btn btn-primary search-submit">Buscar opciones</button>
+          </div>
+          <p class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Bogotá en cifras (burbujas que aparecen con el scroll) -->
+    <section class="stats" id="statsScroll" aria-labelledby="statsTitle">
+      <div class="container">
+        <div class="stats-head">
+          <h2 class="section-title" id="statsTitle">Bogotá en cifras</h2>
+        </div>
+
+        <div class="stats-track">
+          <div class="stats-spine" aria-hidden="true"><span class="stats-spine-fill"></span></div>
+
+          <ul class="bubbles">
+            <li class="bubble bubble-lg">
+              <span class="bubble-num">1<sup>er</sup></span>
+              <span class="bubble-label">destino con más reuniones asociativas de Colombia</span>
+              <span class="bubble-src">2025</span>
+            </li>
+            <li class="bubble bubble-md">
+              <span class="bubble-num">360.000<small> m²</small></span>
+              <span class="bubble-label">para eventos en el Distrito Ferial</span>
+            </li>
+            <li class="bubble bubble-md">
+              <span class="bubble-num">5°</span>
+              <span class="bubble-label">destino con más reuniones asociativas de Latinoamérica</span>
+            </li>
+            <li class="bubble bubble-lg">
+              <span class="bubble-num">N.º 1</span>
+              <span class="bubble-label">mejor aeropuerto de Sudamérica · El Dorado</span>
+              <span class="bubble-src">Skytrax 2024</span>
+            </li>
+          </ul>
+
+          <div class="stats-cta">
+            <a href="#" class="btn btn-outline">Ver más de Bogotá en cifras</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Razones para elegir a Bogotá -->
+    <section class="section" id="razones">
+      <div class="container">
+        <h2 class="section-title">Razones para elegir a Bogotá</h2>
+        <div class="cards-grid">
+          <a href="razon-ubicacion.html" class="card-square"><div class="card-media"><span class="ph-label">Imagen</span></div><h3 class="card-title">Ubicación y esencia</h3></a>
+          <a href="razon-conectividad.html" class="card-square"><div class="card-media"><span class="ph-label">Imagen</span></div><h3 class="card-title">Conectividad</h3></a>
+          <a href="razon-infraestructura.html" class="card-square"><div class="card-media"><span class="ph-label">Imagen</span></div><h3 class="card-title">Infraestructura</h3></a>
+          <a href="razon-eventos.html" class="card-square"><div class="card-media"><span class="ph-label">Imagen</span></div><h3 class="card-title">Anfitriona de eventos internacionales</h3></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organiza tu evento -->
+    <section class="section section-alt" id="organiza">
+      <div class="container">
+        <h2 class="section-title">Organiza tu evento</h2>
+        <div class="cards-grid cards-grid-3">
+          <a href="listado.html?tipo=alojamiento" class="card-plan">
+            <div class="card-media"><span class="ph-label">Imagen</span></div>
+            <div class="card-body">
+              <h3 class="card-title">Alojamientos</h3>
+              <p class="card-text">Encuentra hoteles con tarifas y bloqueos para grupos, cerca de los recintos y las zonas de negocios.</p>
+              <span class="card-link">Explorar →</span>
+            </div>
+          </a>
+          <a href="listado.html?tipo=locaciones" class="card-plan">
+            <div class="card-media"><span class="ph-label">Imagen</span></div>
+            <div class="card-body">
+              <h3 class="card-title">Locaciones para eventos</h3>
+              <p class="card-text">Centros de convenciones, recintos feriales, hoteles con salones y espacios únicos para eventos de 20 a más de 25.000 personas.</p>
+              <span class="card-link">Explorar →</span>
+            </div>
+          </a>
+          <a href="listado.html?tipo=proveedores" class="card-plan">
+            <div class="card-media"><span class="ph-label">Imagen</span></div>
+            <div class="card-body">
+              <h3 class="card-title">Proveedores especializados</h3>
+              <p class="card-text">Conecta con operadores profesionales, agencias, montaje, audiovisuales, catering y transporte para tu evento.</p>
+              <span class="card-link">Explorar →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

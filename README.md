@@ -2,26 +2,48 @@
 
 Prototipo de **Visit Conecta**, subportal de [visitbogota.co](https://visitbogota.co) orientado al turismo **MICE** (Meetings, Incentives, Conferences & Exhibitions).
 
-## Objetivo
+Es un **wireframe lo-fi navegable**: solo negro, grises y líneas punteadas, sin compromiso gráfico. Está hecho 100 % en HTML, CSS y JavaScript, sin frameworks ni servidor.
 
-Ofrecer a organizadores de eventos, agencias y asociaciones un punto de entrada único para planear reuniones, incentivos, congresos y ferias en Bogotá.
+## Cómo verlo
 
-## Alcance del prototipo (borrador)
+Abre `index.html` desde un servidor estático. Por ejemplo, con Python:
 
-- Por qué Bogotá como destino MICE: conectividad, cifras e infraestructura
-- Recintos y centros de convenciones
-- Hoteles y capacidad de alojamiento para grupos
-- Proveedores y servicios para eventos
-- Calendario de eventos y congresos
-- Solicitud de apoyo / propuesta (RFP) y contacto con el equipo del destino
+```bash
+python3 -m http.server 5500
+```
 
-## Estado
+y entra a <http://localhost:5500>.
 
-En fase de prototipo. Stack y estructura por definir.
+## Páginas
+
+| Página | Contenido |
+|---|---|
+| `index.html` | Home: hero con buscador "Háblanos de tu evento", Bogotá en cifras (burbujas al hacer scroll), Razones para elegir a Bogotá y Organiza tu evento |
+| `razon-ubicacion.html` | Ubicación y esencia: zoom del continente a Bogotá |
+| `razon-conectividad.html` | Conectividad: avión que recorre la ruta y revela los datos |
+| `razon-infraestructura.html` | Infraestructura: plano del Distrito Ferial que se arma, con contadores |
+| `razon-eventos.html` | Anfitriona de eventos internacionales / Casos de éxito: línea horizontal de eventos |
+| `listado.html` | Listado tipo e-commerce de locaciones, alojamiento y proveedores, con filtros |
+
+El listado lee su estado de la URL (`?tipo=locaciones&asistentes=100-500&evento=congreso&fecha=2027-03`). Así responde igual desde el buscador del home, el menú principal o las tarjetas.
 
 ## Estructura
 
 ```
 .
-└── README.md
+├── index.html
+├── listado.html
+├── razon-*.html          # 4 internas de "Razones para elegir a Bogotá"
+├── css/
+│   ├── styles.css        # base, header, menú, home
+│   ├── razones.css       # internas y escenas de scroll
+│   └── listado.css       # listado y filtros
+└── js/
+    ├── main.js           # menú, submenús, buscador
+    ├── razones.js        # escenas ligadas al scroll
+    └── listado.js        # datos de ejemplo, filtros, orden
 ```
+
+## Datos
+
+Los datos de "Bogotá en cifras" y de las internas provienen de [bogotabureau.org](https://bogotabureau.org). Los textos Lorem ipsum, las cifras en `0`/`00` y los resultados del listado son contenido de ejemplo.

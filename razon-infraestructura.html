@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Conecta · Infraestructura (wireframe)</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/razones.css">
+</head>
+<body data-razon="infraestructura">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-ph" aria-label="Visit Conecta · Inicio">LOGO</a>
+      <nav class="main-nav" aria-label="Principal">
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-porque">Por qué Bogotá <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-porque">
+            <li><a href="#">Razones para elegir Bogotá</a></li>
+            <li><a href="#">Bogotá para reuniones en cifras</a></li>
+            <li><a href="#">Sectores y conocimiento</a></li>
+            <li><a href="#">Conectividad y ubicación</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-espacios">Espacios y servicios <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-espacios">
+            <li><a href="listado.html?tipo=locaciones">Locaciones</a></li>
+            <li><a href="listado.html?tipo=alojamiento">Alojamiento</a></li>
+            <li><a href="listado.html?tipo=proveedores">Proveedores especializados</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-experiencias">Experiencias para grupos <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-experiencias">
+            <li><a href="#">Cena y gastronomía</a></li>
+            <li><a href="#">Cultura y recorridos</a></li>
+            <li><a href="#">Integración de equipos</a></li>
+            <li><a href="#">Viajes de incentivo</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-organiza">Organiza tu evento <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-organiza">
+            <li><a href="#">Cómo podemos ayudarte</a></li>
+            <li><a href="#">Postula a Bogotá como sede</a></li>
+            <li><a href="#">Visitas de inspección</a></li>
+            <li><a href="#">Información práctica</a></li>
+            <li><a href="#">Materiales para tu evento</a></li>
+            <li><a href="#">Sostenibilidad y accesibilidad</a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub-agenda">Agenda de eventos <span class="chev" aria-hidden="true">▾</span></button>
+          <ul class="sub-menu" id="sub-agenda">
+            <li><a href="#">Calendario de congresos, ferias y convenciones</a></li>
+            <li><a href="razon-eventos.html">Casos de éxito</a></li>
+          </ul>
+        </div>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="intern-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta"><a href="index.html">Inicio</a> / <a href="index.html#razones">Razones para elegir a Bogotá</a> / <span>Infraestructura</span></nav>
+        <h1 class="intern-title">Infraestructura</h1>
+        <p class="lead">Un distrito ferial integrado —Ágora Bogotá, Corferias y Hilton Bogotá Corferias— y una oferta hotelera de clase internacional.</p>
+      </div>
+    </section>
+
+    <section class="scrolly" data-scene="build" aria-label="Así se arma el Distrito Ferial">
+      <div class="scrolly-sticky">
+        <div class="container scene-bar">
+          <div class="scene-progress" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="container scene-stage">
+          <div class="infra-grid">
+            <div class="plan-col">
+              <div class="plan" role="img" aria-label="Plano esquemático del Distrito Ferial">
+                <span class="plan-north">N ↑</span>
+                <div class="blk blk-agora" data-at="0.08"><div>Ágora Bogotá<small>Centro de convenciones</small></div></div>
+                <div class="blk blk-corferias" data-at="0.3"><div>Corferias<small>Recinto ferial</small></div></div>
+                <div class="blk blk-hilton" data-at="0.52"><div>Hilton Bogotá Corferias<small>Hotel</small></div></div>
+                <div class="blk blk-road" data-at="0.74">→ Aeropuerto El Dorado · 15 min</div>
+              </div>
+              <div class="plan-caps">
+                <p class="plan-cap">Ágora Bogotá · Lorem ipsum dolor sit amet, centro de convenciones.</p>
+                <p class="plan-cap">Corferias · Lorem ipsum dolor sit amet, recinto de ferias y exposiciones.</p>
+                <p class="plan-cap">Hilton Bogotá Corferias · Lorem ipsum, alojamiento dentro del distrito.</p>
+                <p class="plan-cap">Todo conectado a 15 minutos del aeropuerto internacional.</p>
+              </div>
+            </div>
+            <div class="counters">
+              <div class="counter"><span class="counter-num" data-target="68" data-range="0.08,0.4">0</span><span class="counter-label">áreas de reuniones y exhibiciones</span></div>
+              <div class="counter"><span class="counter-num" data-target="400" data-prefix="+" data-range="0.5,0.7">+0</span><span class="counter-label">habitaciones en el distrito</span></div>
+              <div class="counter"><span class="counter-num" data-target="25000" data-range="0.3,0.65">0</span><span class="counter-label">personas de capacidad máxima</span></div>
+              <div class="counter"><span class="counter-num" data-target="360000" data-suffix=" m²" data-range="0.3,0.9">0 m²</span><span class="counter-label">para eventos</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container intern-body">
+        <div>
+          <h2>Infraestructura de talla mundial</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
+          <p>Cras mattis consectetur purus sit amet fermentum. Vestibulum id ligula porta felis euismod semper. Maecenas faucibus mollis interdum, nullam quis risus eget urna mollis ornare vel eu leo.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla.</p>
+        </div>
+        <aside class="data-box">
+          <h3>Datos clave</h3>
+          <ul>
+            <li><strong>68</strong>áreas de reuniones y exhibiciones</li>
+            <li><strong>+400</strong>habitaciones en el Distrito Ferial</li>
+            <li><strong>25.000</strong>personas de capacidad máxima</li>
+            <li><strong>360.000 m²</strong>para eventos</li>
+          </ul>
+          <p class="data-src">Fuente: bogotabureau.org/infraestructura-de-bogota</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Otras razones para elegir a Bogotá</h2>
+        <div class="cards-grid cards-grid-3" id="otherReasons"></div>
+      </div>
+    </section>
+
+    <section class="intern-cta">
+      <div class="container">
+        <h2>¿Listo para traer tu evento a Bogotá?</h2>
+        <a href="index.html#eventSearch" class="btn btn-primary">Háblanos de tu evento</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/razones.js"></script>
+</body>
+</html>
